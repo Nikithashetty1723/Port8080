@@ -1,0 +1,1 @@
+A job itself it runs the pipeline without manual interepetion which is automatically trigger is called trigger.
